@@ -9,11 +9,15 @@ A titled deadline that the app counts down to, such as an exam or a bill's due d
 _Avoid_: Goal, reminder, timer, event, repeating countdown, recurring countdown
 
 **Time's up**:
-The state of a **Countdown** for the 24 hours after its deadline, after which it is closed.
+The state of a **Countdown** for the 24 hours after its deadline, after which it becomes a **Completed Countdown**.
 _Avoid_: Expired, overdue, finished
 
+**Completed Countdown**:
+A **Countdown** that has stopped counting, either because its **Time's up** ended or because the person marked it completed before the deadline. It is kept until the person deletes it.
+_Avoid_: Closed, finished, archived, cancelled
+
 **Reactivate**:
-To set a **Countdown** counting again towards a deadline, after it has reached **Time's up** or been closed. Only the person does this; the app never reactivates a **Countdown** by itself.
+To set a **Countdown** that is in **Time's up**, or a **Completed Countdown**, counting again towards a deadline. Only the person does this; the app never reactivates a **Countdown** by itself.
 _Avoid_: Extend, restart, reset, renew, repeat
 
 **Pinned Countdown**:
