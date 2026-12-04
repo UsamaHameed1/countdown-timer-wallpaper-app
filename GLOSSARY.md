@@ -12,6 +12,10 @@ _Avoid_: Goal, reminder, timer, event, repeating countdown, recurring countdown
 The state of a **Countdown** for the 24 hours after its deadline, after which it is closed.
 _Avoid_: Expired, overdue, finished
 
+**Reactivate**:
+To set a **Countdown** counting again towards a deadline, after it has reached **Time's up** or been closed. Only the person does this; the app never reactivates a **Countdown** by itself.
+_Avoid_: Extend, restart, reset, renew, repeat
+
 **Pinned Countdown**:
 One of up to three **Countdowns** the person has chosen by hand to show on the lock screen.
 _Avoid_: Top goal, most important goal, favourite
