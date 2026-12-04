@@ -5,15 +5,19 @@ An Android app that keeps the time remaining until a person's important dates in
 ## Language
 
 **Countdown**:
-A titled deadline that the app counts down to, such as an exam or a bill's due date. The deadline is a date, with a time of day when the person sets one. It counts down once and never repeats by itself. It shows time remaining and nothing more: no progress, sub-tasks or habits.
+A titled deadline that the app counts down to, such as an exam or a bill's due date. The deadline is a date, with a time of day when the person sets one. It counts down once and never repeats by itself. It shows time remaining before its deadline and **Time elapsed** after it, and nothing more: no progress, sub-tasks or habits.
 _Avoid_: Goal, reminder, timer, event, repeating countdown, recurring countdown
 
 **Time's up**:
-The state of a **Countdown** for the 24 hours after its deadline, after which it becomes a **Completed Countdown**.
+The state of a **Countdown** from its deadline until the person marks it completed, **Reactivates** it or deletes it. It never ends by itself.
 _Avoid_: Expired, overdue, finished
 
+**Time elapsed**:
+How long ago a **Countdown**'s deadline passed, shown in place of time remaining while it is in **Time's up**.
+_Avoid_: Lap, overtime, time overdue
+
 **Completed Countdown**:
-A **Countdown** that has stopped counting, either because its **Time's up** ended or because the person marked it completed before the deadline. It is kept until the person deletes it.
+A **Countdown** the person has marked completed, before its deadline or during **Time's up**. It has stopped counting and is kept until the person **Reactivates** or deletes it.
 _Avoid_: Closed, finished, archived, cancelled
 
 **Reactivate**:
